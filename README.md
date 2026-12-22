@@ -9,7 +9,7 @@
 ![Licencia](https://img.shields.io/badge/licencia-MIT-blue)
 ![Estado](https://img.shields.io/badge/estado-prototipo-orange)
 
-[Ver demo](https://TU-USUARIO.github.io/TU-REPOSITORIO) · [Reportar un problema](../../issues)
+[Ver demo](https://miejoma.github.io/Calibre) · [Reportar un problema](../../issues)
 
 </div>
 
